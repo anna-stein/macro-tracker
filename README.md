@@ -1,5 +1,7 @@
 # Macro Tracker
 
+Built with Claude. I defined what the app should do, tested it and iterated on it. The app also calls Claude to estimate meals.
+
 A personal nutrition and activity tracker built on **Google Sheets + Google Apps Script**, with meal estimates from **Claude** (Anthropic API).
 
 Snap a photo of a meal or describe it, and the phone web app asks Claude to estimate calories, protein, carbs, fat and fiber, then logs the result to a Google Sheet. Daily and weekly views compare intake against your targets.
