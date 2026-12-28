@@ -1,6 +1,6 @@
 # Macro Tracker
 
-Built with Claude. I defined what the app should do, tested it and iterated on it. It estimates meals through the Claude API.
+Built with Claude. I defined what the app should do, tested it in daily use while tracking calories, and iterated on it. It estimates meals through the Claude API.
 
 A personal nutrition and activity tracker built on **Google Sheets + Google Apps Script**, with meal estimates from **Claude** (Anthropic API).
 
