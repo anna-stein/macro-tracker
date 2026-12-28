@@ -4,6 +4,10 @@ A personal nutrition and activity tracker built on **Google Sheets + Google Apps
 
 Snap a photo of a meal or describe it, and the phone web app asks Claude to estimate calories, protein, carbs, fat and fiber, then logs the result to a Google Sheet. Daily and weekly views compare intake against your targets.
 
+![Macro Tracker: the daily log and the weekly averages](docs/screenshot.png)
+
+*Screenshots use made-up sample data.*
+
 ## Features
 
 - **Photo or text logging**: Claude identifies the items, states portion assumptions and returns structured estimates (via tool use)
